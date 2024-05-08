@@ -1,4 +1,6 @@
-# ZAWA: Essentials 1.0.0
+Species variants of animals are listed, but not captive-bred colors.
+
+## ZAWA: Essentials 1.0.0
 * [[Australian ringneck parrot]]
 * [[Budgerigar]]
 * [[Caique]]
