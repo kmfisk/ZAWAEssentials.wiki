@@ -1,12 +1,12 @@
 Species variants of animals are listed, but not captive-bred colors.
 
 ## ZAWA: Essentials 1.0.0
-* [[Australian ringneck parrot]]* (twenty-eight parrot, Port Lincoln parrot, mallee parrot)
+* [[Australian ringneck parrot]]* (Port Lincoln parrot, twenty-eight parrot, mallee parrot)
 * [[Budgerigar]]
 * [[Caique]]* (white-bellied caique, black-capped caique)
 * [[Chinchilla]]
 * [[Cockatiel]]
-* [[Congo gray parrot]]* ()
+* [[Congo gray parrot]]
 * [[Conure]]* (sun conure, jenday conure, nanday conure, mitred conure, golden conure, blue-crowned conure)
 * [[Eclectus]]* (Solomon Island eclectus, Tanimbar eclectus, Sumba Island eclectus, Vosmaer eclectus)
 * [[Greater prairie chicken]]
