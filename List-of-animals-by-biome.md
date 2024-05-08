@@ -8,17 +8,23 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 
 ### Temperate alpine
   > **minecraft: wooded mountains, taiga mountains** // byg: cika mountains, pointed stone forest // bop: jade cliffs
-* 
+* [[Moho]] (molokai)
+* [[Conure]] (mitred)
 
 
 ### Tropical alpine
   > **minecraft: modified jungle, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: crag gardens // bop: tropic beach,  fungal field,  fungal jungle,  tropics
-* 
+* [[Poicephalus parrot]] (jardine)
+* [[Ringneck parrot]] (plum-headed, malabar)
+* [[Rosella]] (northern)
+* [[Conure]] (sun)
+* [[Moho]] (oahu oo)
 
 
 ### Tundra alpine
   >  **minecraft: mountains, snowy mountains, mountain edge, gravelly mountains, modified gravelly mountains** // byg: alps, bluff peaks // bop: alps,  highland,  highland crag,  highland moor
-* 
+* [[Chinchilla]]
+* [[Kea]]
 
 
 # Desert
@@ -35,17 +41,20 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 # Forest
 ### Dry forest
   > **minecraft: savanna plateau, shattered savanna plateau, forest, wooded hills, birch forest, birch forest hills, flower forest** // byg: ancient forest, aspen forest, boreal forest, cherry blossom forest, deciduous forest, enchanted forest, jacaranda forest, orchard, red oak forest, seasonal deciduous forest, redwood clearing, enchanted forest hills, cherry blossom clearing, aspen clearing, deciduous clearing, seasonal deciduous clearing, aspen forest hills, deciduous forest hills, red oak forest hills, seasonal deciduous forest hills, wooded grassland plateau, wooded meadow, araucaria savanna // bop: redwood forest edge,  orchard,  grove,  seasonal forest,  seasonal orchard,  seasonal pumpkin patch,  woodland
-* 
+* [[Conure]] (blue-crowned)
+* [[Rosella]] (eastern)
+* [[Poicephalus parrot]] (senegal)
+* [[Cockatiel]]
 
 
 ### Temperate forest
   > **minecraft: forest, wooded hills, birch forest, birch forest hills, wooded mountains, flower forest, bamboo jungle, bamboo jungle hills** // byg: ancient forest, aspen forest, boreal forest, cherry blossom forest, deciduous forest, enchanted forest, jacaranda forest, orchard, red oak forest, seasonal deciduous forest, redwood clearing, enchanted forest hills, cherry blossom clearing, aspen clearing, deciduous clearing, seasonal deciduous clearing, guiana clearing, jacaranda clearing, aspen forest hills, deciduous forest hills, red oak forest hills, seasonal deciduous forest hills, wooded grassland plateau, wooded meadow, araucaria savanna, pointed stone forest, guiana springs, crag gardens // bop: redwood forest edge,  orchard,  bamboo blossom grove,  cherry blossom grove,  grove,  mystic grove,  seasonal forest,  seasonal orchard,  seasonal pumpkin patch,  woodland
-* 
+* [[Conure]] (nanday)
 
 
 ### Wet forest
   > **minecraft: dark forest, dark forest hills** // byg: orchard, northern forest, wooded meadow, bayou, glowshroom bayou, mangrove marshes // bop: ominous woods,  ominous mire,  orchard,  bamboo blossom grove,  cherry blossom grove,  lavender forest,  mystic grove,  rainbow hills,  rainforest,  bamboo blossom grove,  cherry blossom grove,  meadow,  meadow forest,  mystic grove,  ominous woods,  ominous mire,  rainbow hills,  shroomy wetland,  wetland,  wetland forest
-* 
+* [[Green-cheek conure]] (black-capped, green-cheek)
 
 
 # Fresh water
@@ -62,12 +71,18 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 # Grassland
 ### Cold grassland
   > **minecraft: plains, snowy tundra, sunflower plains** // byg: allium fields, amaranth fields, autumnal valley, dead sea, grassland plateau, grove, enchanted grove, meadow, lush tundra, orchard, prairie, shrublands, flowering grove, flowering enchanted grove, polluted lake, prairie clearing, wooded grassland plateau, flowering meadow, wooded meadow, rose fields, twilight valley, twilight valley hills // bop: orchard,  flower meadow,  golden prairie,  grassland,  grassland clover patch,  grove clearing,  highland,  highland crag,  lavender field,  mystic plains,  prairie,  shrubland,  shrubland hills,  tundra,  tundra basin
-* 
+* [[Kakariki]] (yellow-fronted)
 
 
 ### Dry grassland
   > **minecraft: plains, savanna, savanna plateau, sunflower plains, badlands, badlands plateau** // byg: allium fields, amaranth fields, autumnal valley, grassland plateau, grove, enchanted grove, meadow, orchard, prairie, shrublands, sierra valley, flowering grove, flowering enchanted grove, prairie clearing, wooded grassland plateau, flowering meadow, wooded meadow, rose fields // bop: orchard,  flower meadow,  golden prairie,  grove clearing,  highland,  lavender field,  lush savanna,  prairie,  shrubland,  shrubland hills
-* 
+* [[Greater prairie chicken]]
+* [[Poicephalus parrot]] (red-bellied, Ruppel's)
+* [[Green-cheek conure]] (painted)
+* [[Ringneck parrot]] (indian, australian)
+* [[Rosella]] (crimson, pale-headed)
+* [[Maned wolf]]
+* [[Budgerigar]]
 
 
 # Ocean
