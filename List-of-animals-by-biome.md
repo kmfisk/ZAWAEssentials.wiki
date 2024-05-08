@@ -79,10 +79,11 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 * [[Greater prairie chicken]]
 * [[Poicephalus parrot]] (red-bellied, Ruppel's)
 * [[Green-cheek conure]] (painted)
-* [[Ringneck parrot]] (indian, australian)
+* [[Ringneck parrot]] (indian)
 * [[Rosella]] (crimson, pale-headed)
 * [[Maned wolf]]
 * [[Budgerigar]]
+* [[Australian ringneck parrot]] (all variants)
 
 
 # Ocean
@@ -104,17 +105,27 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 # Rainforest
 ### Deep rainforest
   > **minecraft: jungle, jungle hills, modified jungle, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: crag gardens, tropical fungal forest, tropical rainforest, fungal patch, tropical fungal rainforest hills, tropical rainforest hills // bop: tropic beach,  fungal field,  fungal jungle,  rainforest cliffs,  rainforest floodplain,  tropics
-* 
+* [[Congo gray parrot]]
+* [[Conure]] (golden)
+* [[Moho]] (kauai oo)
+* [[Eclectus]]
+* [[Hawk-headed parrot]]
+* [[Caique]]
+* [[Green-cheek conure]] (white-necked)
 
 
 ### Dry rainforest
   > **minecraft: plains, sunflower plains, jungle edge, modified jungle edge, bamboo jungle, bamboo jungle hills** // byg: allium fields, amaranth fields, autumnal valley, grassland plateau, grove, enchanted grove, meadow, orchard, prairie, flowering grove, flowering enchanted grove, wooded grassland plateau, flowering meadow, wooded meadow, rose fields, crag gardens, guiana clearing, jacaranda clearing, guiana springs // bop: golden prairie,  grassland clover patch,  lavender field,  shrubland hills,  tropic beach,  fungal field,  fungal jungle,  rainforest floodplain,  tropics
-* 
+* [[Green-cheek conure]] (ochre-marked, crimson-bellied)
+* [[Quaker parakeet]]
+* [[Australian ringneck parrot]] (all variants)
 
 
 ### Wet rainforest
   > **minecraft: jungle, jungle hills, modified jungle, swamp, swamp hills** // byg: guiana shield, tropical fungal forest, tropical rainforest, fungal patch, jacaranda forest hills, tropical fungal rainforest hills, tropical rainforest hills, bayou, cold swamplands, cypress swamplands, glowshroom bayou, mangrove marshes, vibrant swamplands, coral mangroves, bog, marshlands // bop: rainforest,  rainforest cliffs, bayou mangrove,  bayou,  deep bayou,  dense marsh,  highland moor,  marsh,  rainforest floodplain,  shroomy wetland,  wetland,  wetland forest
-* 
+* [[Conure]] (jenday)
+* [[Green-cheek conure]] (fiery-shouldered)
+* [[Ringneck parrot]] (moustache)
 
 
 # Savanna
@@ -131,13 +142,14 @@ This is a list of animals by ZAWA's habitat ranges, including the biome list for
 # Taiga
 ### Coastal taiga
   > **minecraft: taiga, giant tree taiga, beach, stone shore, snowy beach** // byg: blue taiga, cika woods, coniferous forest, evergreen taiga, great lakes, seasonal taiga, snowy blue taiga, the black forest, zelkova forest, evergreen clearing, coniferous clearing, zelkova clearing, boreal clearing, black forest clearing, forest fault, great lake isles, seasonal giant taiga, seasonal taiga hills, red spruce taiga, snowy rocky black beach, snowy black beach, white beach, rainbow beach, basalt barrera // bop: coniferous forest,  coniferous lakes,  fir clearing,  flower meadow,  meadow,  meadow forest,  ominous woods,  ominous mire,  gravel beach
-* 
+* [[Kakariki]] (red-fronted)
+* [[Moho]] (hawaii oo)
 
 
 # Tundra
 ### Coastal tundra
   > **minecraft: frozen ocean, frozen river, snowy beach, ice spikes** // byg: shattered glacier, alpine foothills, frozen lake, snowy rocky black beach, snowy black beach // bop: cold desert,  muskeg
-* 
+* [[Kakariki]] (Antipodes island)
 
 
 ### Inland tundra
