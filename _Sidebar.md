@@ -1,5 +1,5 @@
 ### **[[Home]]**
 
-## **[[Animals|Animals listed by attributes]]**
+## **[[Animals|List of all animals]]**
 
 ### **[[Items]]**
