@@ -1,6 +1,17 @@
-Species variants of animals are listed, but not captive-bred colors.
+There are several pages listing all available animals in the mod, sorted by attribute:
+
+- [[List of animals by biome|List-of-animals-by-biome]]
+- [[List of animals by conservation status|List-of-animals-by-conservation-status]]
+- [[List of animals by region|List-of-animals-by-region]]
+- [[List of animals by size|List-of-animals-by-size]]
+- [[List of animals by temperament|List-of-animals-by-temperament]]
+- [[List of animals by type|List-of-animals-by-type]]
+
+You can also view a list of animals sorted by [[diets]]!
+
 
 ## ZAWA: Essentials 1.0.0
+Species variants of animals are listed, but not captive-bred colors.
 * [[Australian ringneck parrot]]* (Port Lincoln parrot, twenty-eight parrot, mallee parrot)
 * [[Budgerigar]]
 * [[Caique]]* (white-bellied caique, black-capped caique)
