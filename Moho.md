@@ -1,4 +1,4 @@
-The **moho** is a [[small|List-of-animals-by-size#small]] [[bird|List-of-animals-by-type#bird]]. Native to [[Hawaii|List-of-animals-by-region#Oceania]].
+The **moho** is a [[small|List-of-animals-by-size#small]] [[bird|List-of-animals-by-type#bird]] native to [[Hawaii|List-of-animals-by-region#Oceania]].
 
 ## Spawning and taming
 Mohos are [[ultra rare|Animal-stats#rarity]] spawns in [[coastal taiga (Hawaii), tropical alpine (O'ahu), temperate alpine (Moloka'i), and deep rainforest (Kaua'i) biomes|List-of-animals-by-biome#temperate-alpine]]. They spawn alone. 
@@ -7,7 +7,7 @@ The mohos are a [[X|Animal-stats#speed]], [[timid|Animal-stats#timid]] animal; t
 
 Mohos can be captured and transported with either [[capture nets|Animal-capture#capture-net]] or [[capture cages|Animal-capture#capture-cage]].
 
-Giant pandas can be tamed with [[herbivore kibble|Animal-stats#kibble]].
+Mohos can be tamed with [[herbivore kibble|Animal-stats#kibble]].
 
 
 ## Care
