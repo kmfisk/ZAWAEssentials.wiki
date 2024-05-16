@@ -1,7 +1,7 @@
 The **moho** is a [[small|List-of-animals-by-size#small]] [[bird|List-of-animals-by-type#bird]] native to [[Hawaii|List-of-animals-by-region#Oceania]].
 
 ## Spawning and taming
-Mohos are [[ultra rare|Animal-stats#rarity]] spawns in [[coastal taiga (Hawaii), tropical alpine (O'ahu), temperate alpine (Moloka'i), and deep rainforest (Kaua'i) biomes|List-of-animals-by-biome#temperate-alpine]]. They spawn alone. 
+Mohos are [[ultra rare|Animal-stats#rarity]] spawns in [[coastal taiga|List-of-animals-by-biome#coastal-taiga]] (Hawaii), [[tropical alpine|List-of-animals-by-biome#tropical-alpine]] (O'ahu), [[temperate alpine|List-of-animals-by-biome#temperate-alpine]] (Moloka'i), and [[deep rainforest|List-of-animals-by-biome#deep-rainforest]] (Kaua'i) biomes. They spawn alone. 
 
 The mohos are a [[X|Animal-stats#speed]], [[timid|Animal-stats#timid]] animal; they will acknowledge players, but not attack them unless hit.
 
@@ -23,4 +23,4 @@ Mohos are a [[low|Animal-breeding]] fertility species, and can be bred with **al
 __(note: exhibit building sections contain a mix of gameplay information and building advice. Not all recommendations are necessary to keep animals happy, fed, and watered, but can help players build a realistic enclosure.)__
 
 ## Variants
-Mohos have 4  natural variants: Hawaii, O'ahu, Moloka'i, and Kaua'i.
+Mohos have 4 natural variants: Hawaii, O'ahu, Moloka'i, and Kaua'i.
