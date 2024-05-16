@@ -13,7 +13,7 @@ Australian ringneck parrots can be tamed with [[herbivore kibble|Animal-stats#ki
 ## Care
 Australian ringneck parrots have 3 hearts (6 points) of health, can deal 0.5 hearts (1 points) of damage, and drop small meat upon death.
 
-Australian ringneck parrots are [[small|animal-stats#Size]] animals with modest food needs. They eat a [[herbivore|Diets#herbivore]] diet, consisting of fruit, vegetables and roughage.
+Australian ringneck parrots are [[small|animal-stats#Size]] animals with modest food needs. They eat a [[herbivore|Diets#herbivore]] diet consisting of fruit, vegetables and roughage.
 
 Australian ringneck parrots can use [[perching blocks|Items#Perching-blocks]], [[scented ball|Items#Scented-ball]], [[tire swing|Items#Tire-swings]], [[hanging browse|Items#Hanging-browse]], [[sprinkler|Items#Sprinkler]], [[puzzle feeder|Items#Puzzle-feeder]], [[apple ice treat|Items#Apple-ice-treat]], [[cup feeder|Blocks#Cup-feeder]], [[large bird toy|Items#Large-bird-toy]], [[bell toy|Blocks#Bell-toy]] and [[hanging perch|Items#Hanging-perch]] enrichment items.
 
